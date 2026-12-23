@@ -1,28 +1,4 @@
 {
-  "date": "2026-12-22",
-  "listings": [
-    {
-      "source": "Hamnett Hayward",
-      "source_id": "1558",
-      "address": "57 High Street, Long Crendon, Aylesbury",
-      "price": 1875000,
-      "price_display": "£1,875,000",
-      "bedrooms": 5,
-      "bathrooms": 4,
-      "property_type": null,
-      "summary": "This outstanding five-bedroom family home straddles the picturesque High Street and Chearsley Road. Spanning an impressive 4,496 square feet, the property boasts an exceptional layout with a stunning (...)",
-      "url": "https://www.hamnetthayward.co.uk/properties-for-sale/property/1558-57-high-street-long-crendon-aylesbury",
-      "thumbnail": "https://cdns3.estateweb.com/assets/9795/of/4/pro/35115025/main/1.jpg",
-      "village": "Long Crendon",
-      "sources": [
-        {
-          "name": "Hamnett Hayward",
-          "url": "https://www.hamnetthayward.co.uk/properties-for-sale/property/1558-57-high-street-long-crendon-aylesbury"
-        }
-      ],
-      "id": "Hamnett Hayward::1558",
-      "has_land_mention": false,
-      "first_seen": "2026-12-22"
-    }
-  ]
+  "date": "2026-12-23",
+  "listings": []
 }
